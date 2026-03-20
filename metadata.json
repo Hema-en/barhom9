@@ -1,0 +1,5 @@
+{
+  "name": "Eid Greeting Surprise",
+  "description": "A beautiful interactive Eid al-Fitr greeting card with a 3D envelope opening animation, music, and a special surprise.",
+  "requestFramePermissions": ["autoplay"]
+}
